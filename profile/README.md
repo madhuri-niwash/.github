@@ -120,3 +120,36 @@ The system follows a microservices-based architecture with the following compone
 ## Technology Stack
 
 ### Frontend
+
+## Flow Configuration
+```
+{Type: "file", Domain: "static.madhuriniwash.in", Path: "/app/static"},
+{Type: "file", Domain: "rent.madhuriniwash.in", Path: "/app/web/rent"},
+{Type: "proxy", Domain: "agreement.madhuriniwash.in", Target: "127.0.0.1", Port: 50006},
+
+{Type: "file", Domain: "madhuriniwash.in", Path: "/ui"},
+{Type: "file", Domain: "www.madhuriniwash.in", Path: "/ui"},
+{Type: "file", Domain: "10.10.10.10", Path: "/ui"},
+{Type: "file", Domain: "madhuriniwash.local", Path: "/ui"},
+
+{Type: "proxy", Target: "127.0.0.1", Port: 8080, PathPrefix: "/api"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50000, PathPrefix: "/event"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50000, PathPrefix: "/subscribe"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50000, PathPrefix: "/publish"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50000, PathPrefix: "/controller"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50001, PathPrefix: "/ip"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50002, PathPrefix: "/admin"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50003, PathPrefix: "/token"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50003, PathPrefix: "/login"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50003, PathPrefix: "/logout"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50004, PathPrefix: "/iot"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50007, PathPrefix: "/api/push-notifications/"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50007, PathPrefix: "/notify/"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50008, PathPrefix: "/power/"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50009, PathPrefix: "/github"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50009, PathPrefix: "/webhook"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50010, PathPrefix: "/misc"},
+{Type: "proxy", Target: "127.0.0.1", Port: 50011, PathPrefix: "/cron/"},
+```
+
+

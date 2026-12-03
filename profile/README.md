@@ -1,6 +1,6 @@
 # 🏠 Madhuri Niwash - Home Automation System
 
-![Flow diagram](flow.svg)
+![Flow diagram](.github/profile/flow.svg)
 
 ## Working Repos
  - git@github.com:madhuri-niwash/gateway.git (firwall certificates and all)
